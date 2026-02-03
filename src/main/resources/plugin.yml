@@ -1,0 +1,8 @@
+name: TestBow
+version: 1.0
+authors: [ Astemir ]
+main: ru.astemir.test.TestBowPlugin
+api-version: '1.21'
+commands:
+  test_anim:
+    description: ""
